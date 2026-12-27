@@ -730,6 +730,13 @@ dónde se consigue la llave. Se guarda cifrada (AES-256-GCM, la misma
 `ENCRYPTION_KEY` que protege el token de WhatsApp) y la pantalla solo enseña
 sus últimos 4.
 
+Un ejemplo con otro proveedor: para usar
+[TrustedRouter](https://trustedrouter.com/docs?utm_source=vocero-crm), que
+atiende por pasarelas cifradas y verificables, elige «Otro compatible con
+OpenAI», escribe `https://api.trustedrouter.com` como base URL y un modelo
+(por ejemplo `deepseek/deepseek-v4-flash`), y pega la llave que creas en
+[su consola](https://trustedrouter.com/console/api-keys?utm_source=vocero-crm).
+
 Si el proveedor rechaza la llave (401) o la cuenta se queda sin saldo (402),
 la llave se pausa sola, un banner lo dice en toda la app y Ajustes → IA
 explica cuál de las dos cosas pasó. Guardar una llave nueva —o «Probar

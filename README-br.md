@@ -693,6 +693,13 @@ ajuda dobrável explica onde conseguir a chave. É guardada cifrada
 (AES-256-GCM, a mesma `ENCRYPTION_KEY` que protege o token de WhatsApp) e a
 tela só mostra os últimos 4.
 
+Um exemplo com outro provedor: para usar o
+[TrustedRouter](https://trustedrouter.com/docs?utm_source=vocero-crm), que
+atende por gateways criptografados e verificáveis, escolha «Outro compatível
+com OpenAI», escreva `https://api.trustedrouter.com` como URL base e um modelo
+(por exemplo `deepseek/deepseek-v4-flash`), e cole a chave que você cria no
+[console dele](https://trustedrouter.com/console/api-keys?utm_source=vocero-crm).
+
 Se o provedor rejeitar a chave (401) ou a conta ficar sem saldo (402), a chave
 pausa sozinha, um banner avisa na app inteira e Ajustes → IA explica qual das
 duas coisas aconteceu. Salvar uma chave nova — ou «Testar conexão» com a
